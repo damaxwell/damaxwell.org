@@ -1,4 +1,4 @@
 # Build settings
-active_term: "Fall 2026"
+active_term: "Spring 2027"
 is_root: true # Main course site is_root, children sites are not.
 markdown: kramdown
