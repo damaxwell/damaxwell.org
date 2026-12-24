@@ -1,0 +1,622 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Quizzes</title>
+
+    <!-- Cache control -->
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">    
+    <!-- Site styles -->
+    <link rel="stylesheet" href="assets/css/main.css">
+    
+    <!-- KaTeX for math rendering -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" crossorigin="anonymous">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" crossorigin="anonymous"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+    
+    <!-- Highlight.js for code syntax highlighting -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/default.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+</head>
+
+<body class="default">
+    <!-- Header with navigation toggle -->
+    <header class="page-header" id="page-top">
+        <div class="burger-outer hide-large">
+            <button class="burger-button" onclick="toggleNav()" aria-label="Toggle navigation">
+                <svg id="burger-svg" viewBox="0 0 100 100" width="20" height="20">
+                    <rect y="13" width="100" height="15" rx="7.5"></rect>
+                    <rect y="42.5" width="100" height="15" rx="7.5"></rect>
+                    <rect y="72" width="100" height="15" rx="7.5"></rect>
+                </svg>
+            </button>
+        </div>
+        <div class="page-header-title" onclick="closeNav()">
+                <a href="index.html#page-top">
+                <span class="hide-large">Math 253: Calculus III</span>
+                <span class="hide-small">Math 253: Calculus III</span>
+                </a>
+        </div>
+    </header>
+
+    <!-- Main content area -->
+    <div id="main" class="primary-body">
+        <!-- Side navigation -->
+        <nav id="nav" role="navigation">
+            
+                
+                    
+                    <div class="entry">
+                        <a onclick="closeNav()" 
+                            
+                            href="assets/Syllabus.pdf"
+                            alt="Syllabus">
+                            Syllabus
+                        </a>
+                    </div>
+                
+            
+                
+                    
+                    <div class="entry">
+                        <a onclick="closeNav()" 
+                            
+                            href="homework.html"
+                            alt="Homework">
+                            Homework
+                        </a>
+                    </div>
+                
+            
+                
+                    
+                    <div class="entry">
+                        <a onclick="closeNav()" 
+                            class="active"
+                            href="quizzes.html"
+                            alt="Quizzes">
+                            Quizzes
+                        </a>
+                    </div>
+                
+            
+                
+                    
+                    <div class="entry">
+                        <a onclick="closeNav()" 
+                            
+                            href="exams.html"
+                            alt="Exams">
+                            Exams
+                        </a>
+                    </div>
+                
+            
+                
+                    
+                    <div class="entry">
+                        <a onclick="closeNav()" 
+                            
+                            href="https://discord.gg/82ME4Vvrk"
+                            alt="Discord">
+                            Discord
+                        </a>
+                    </div>
+                
+            
+                
+                    
+                    <div class="entry">
+                        <a onclick="closeNav()" 
+                            
+                            href="https://canvas.alaska.edu/courses/21598"
+                            alt="Canvas">
+                            Canvas
+                        </a>
+                    </div>
+                
+            
+            
+                <div class="nav-divider"></div>
+                <div class="entry faculty-home">
+                    <a onclick="closeNav()" 
+                    href="/index.html"
+                    alt="Faculty Home">
+                        David Maxwell
+                    </a>
+                </div>
+            
+        </nav>
+
+        <!-- Page content -->
+        <div class="page-margins">
+            <div class="page-content" onclick="closeNav()">
+                <h2 id="quizzes">Quizzes</h2>
+
+<p>Links to this semester’s quizzes and solutions appear here.</p>
+
+<!-- 
+
+<table class="asst-table">
+<tr><th colspan="3"><b>Spring 2027</b></th></tr>
+
+</table>
+ -->
+
+<h3 id="sample-past-quizzes">Sample past quizzes</h3>
+
+<p>These are quizzes from past semesters with different instructors.  They can be a helpful study aid.</p>
+
+<div>
+
+
+
+<table class="asst-table">
+<tr><th colspan="3"><b>Fall 2024</b></th></tr>
+
+<tr>
+<td>Quiz 1</td>
+<td> <a href="quizzes/2024-Fall/Quiz1.pdf">Blank</a></td>
+<td> <a href="quizzes/2024-Fall/Quiz1Sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 2</td>
+<td> <a href="quizzes/2024-Fall/Quiz2.pdf">Blank</a></td>
+<td> <a href="quizzes/2024-Fall/Quiz2Sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 3</td>
+<td> <a href="quizzes/2024-Fall/Quiz3.pdf">Blank</a></td>
+<td> <a href="quizzes/2024-Fall/Quiz3Sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 4</td>
+<td> <a href="quizzes/2024-Fall/Quiz4.pdf">Blank</a></td>
+<td> <a href="quizzes/2024-Fall/Quiz4Sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 5</td>
+<td> <a href="quizzes/2024-Fall/Quiz5.pdf">Blank</a></td>
+<td> <a href="quizzes/2024-Fall/Quiz5Sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 6</td>
+<td> <a href="quizzes/2024-Fall/Quiz6.pdf">Blank</a></td>
+<td> <a href="quizzes/2024-Fall/Quiz6Sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 8</td>
+<td> <a href="quizzes/2024-Fall/Quiz8.pdf">Blank</a></td>
+<td> <a href="quizzes/2024-Fall/Quiz8Sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 9</td>
+<td> <a href="quizzes/2024-Fall/Quiz9.pdf">Blank</a></td>
+<td> <a href="quizzes/2024-Fall/Quiz9Sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 10</td>
+<td> <a href="quizzes/2024-Fall/Quiz10.pdf">Blank</a></td>
+<td> <a href="quizzes/2024-Fall/Quiz10Sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 11</td>
+<td> <a href="quizzes/2024-Fall/Quiz11.pdf">Blank</a></td>
+<td> <a href="quizzes/2024-Fall/Quiz11Sols.pdf">Solutions</a></td>
+</tr>
+
+</table>
+
+
+
+
+<table class="asst-table">
+<tr><th colspan="3"><b>Fall 2022</b></th></tr>
+
+<tr>
+<td>Quiz 1</td>
+<td> <a href="quizzes/2022-Fall/Quiz1.pdf">Blank</a></td>
+<td> <a href="quizzes/2022-Fall/Quiz1Sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 2</td>
+<td> <a href="quizzes/2022-Fall/Quiz2.pdf">Blank</a></td>
+<td> <a href="quizzes/2022-Fall/Quiz2Sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 3</td>
+<td> <a href="quizzes/2022-Fall/Quiz3.pdf">Blank</a></td>
+<td> <a href="quizzes/2022-Fall/Quiz3Sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 4</td>
+<td> <a href="quizzes/2022-Fall/Quiz4.pdf">Blank</a></td>
+<td> <a href="quizzes/2022-Fall/Quiz4Sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 5</td>
+<td> <a href="quizzes/2022-Fall/Quiz5.pdf">Blank</a></td>
+<td> <a href="quizzes/2022-Fall/Quiz5Sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 6</td>
+<td> <a href="quizzes/2022-Fall/Quiz6.pdf">Blank</a></td>
+<td> <a href="quizzes/2022-Fall/Quiz6Sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 7</td>
+<td> <a href="quizzes/2022-Fall/Quiz7.pdf">Blank</a></td>
+<td> <a href="quizzes/2022-Fall/Quiz7Sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 8</td>
+<td> <a href="quizzes/2022-Fall/Quiz8.pdf">Blank</a></td>
+<td> <a href="quizzes/2022-Fall/Quiz8Sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 9</td>
+<td> <a href="quizzes/2022-Fall/Quiz9.pdf">Blank</a></td>
+<td> <a href="quizzes/2022-Fall/Quiz9Sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 10</td>
+<td> <a href="quizzes/2022-Fall/Quiz10.pdf">Blank</a></td>
+<td> <a href="quizzes/2022-Fall/Quiz10Sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 11</td>
+<td> <a href="quizzes/2022-Fall/Quiz11.pdf">Blank</a></td>
+<td> <a href="quizzes/2022-Fall/Quiz11Sols.pdf">Solutions</a></td>
+</tr>
+
+</table>
+
+
+
+
+<table class="asst-table">
+<tr><th colspan="3"><b>Spring 2022</b></th></tr>
+
+<tr>
+<td>Quiz 1</td>
+<td> <a href="quizzes/2022-Spring/qu01_253_2022.pdf">Blank</a></td>
+<td> <a href="quizzes/2022-Spring/solns_qu01_253_2022.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 2</td>
+<td> <a href="quizzes/2022-Spring/qu02_253_2022.pdf">Blank</a></td>
+<td> <a href="quizzes/2022-Spring/solns_qu02_253_2022.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 3</td>
+<td> <a href="quizzes/2022-Spring/qu03_253_2022.pdf">Blank</a></td>
+<td> <a href="quizzes/2022-Spring/solns_qu03_253_2022.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 5</td>
+<td> <a href="quizzes/2022-Spring/qu05-253-2022.pdf">Blank</a></td>
+<td> <a href="quizzes/2022-Spring/solns_qu05_253_2022.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 6</td>
+<td> <a href="quizzes/2022-Spring/qu06_253_2022.pdf">Blank</a></td>
+<td> <a href="quizzes/2022-Spring/solns_qu06_253_2022.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 7</td>
+<td> <a href="quizzes/2022-Spring/qu07-253-2022.pdf">Blank</a></td>
+<td> <a href="quizzes/2022-Spring/solns_qu07_253_2022.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 9</td>
+<td> <a href="quizzes/2022-Spring/qu09-253-2022.pdf">Blank</a></td>
+<td> <a href="quizzes/2022-Spring/solns_qu09_253_2022.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 10</td>
+<td> <a href="quizzes/2022-Spring/qu10-253-2022.pdf">Blank</a></td>
+<td> <a href="quizzes/2022-Spring/solns_qu10_253_2022.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 11</td>
+<td> <a href="quizzes/2022-Spring/qu11-253-2022.pdf">Blank</a></td>
+<td> <a href="quizzes/2022-Spring/solns_qu11_253_2022.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 12</td>
+<td> <a href="quizzes/2022-Spring/qu12-253-2022.pdf">Blank</a></td>
+<td> <a href="quizzes/2022-Spring/solns_qu12_253_2022.pdf">Solutions</a></td>
+</tr>
+
+</table>
+
+
+
+
+<table class="asst-table">
+<tr><th colspan="3"><b>Fall 2021</b></th></tr>
+
+<tr>
+<td>Quiz 1</td>
+<td> <a href="quizzes/2021-Fall/Quiz1.pdf">Blank</a></td>
+<td> <a href="quizzes/2021-Fall/Quiz1Sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 2</td>
+<td> <a href="quizzes/2021-Fall/Quiz2.pdf">Blank</a></td>
+<td> <a href="quizzes/2021-Fall/Quiz2Sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 3</td>
+<td> <a href="quizzes/2021-Fall/Quiz3.pdf">Blank</a></td>
+<td> <a href="quizzes/2021-Fall/Quiz3Sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 4</td>
+<td> <a href="quizzes/2021-Fall/Quiz4.pdf">Blank</a></td>
+<td> <a href="quizzes/2021-Fall/Quiz4Sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 5</td>
+<td> <a href="quizzes/2021-Fall/Quiz5.pdf">Blank</a></td>
+<td> <a href="quizzes/2021-Fall/Quiz5Sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 6</td>
+<td> <a href="quizzes/2021-Fall/Quiz6.pdf">Blank</a></td>
+<td> <a href="quizzes/2021-Fall/Quiz6Sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 7</td>
+<td> <a href="quizzes/2021-Fall/Quiz7.pdf">Blank</a></td>
+<td> <a href="quizzes/2021-Fall/Quiz7Sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 8</td>
+<td> <a href="quizzes/2021-Fall/Quiz8.pdf">Blank</a></td>
+<td> <a href="quizzes/2021-Fall/Quiz8Sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 9</td>
+<td> <a href="quizzes/2021-Fall/Quiz9.pdf">Blank</a></td>
+<td> <a href="quizzes/2021-Fall/Quiz9Sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 10</td>
+<td> <a href="quizzes/2021-Fall/Quiz10.pdf">Blank</a></td>
+<td> <a href="quizzes/2021-Fall/Quiz10Sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 11</td>
+<td> <a href="quizzes/2021-Fall/Quiz11.pdf">Blank</a></td>
+<td> <a href="quizzes/2021-Fall/Quiz11Sols.pdf">Solutions</a></td>
+</tr>
+
+</table>
+
+
+
+<table class="asst-table">
+<tr><th colspan="2"><b>Spring 2021</b></th></tr>
+
+<tr>
+<td>Quiz 1</td>
+<td> <a href="quizzes/2021-Spring/solns_qu01-253-2021.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 2</td>
+<td> <a href="quizzes/2021-Spring/solns_qu02-253-2021.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 3</td>
+<td> <a href="quizzes/2021-Spring/solns_qu03-253-2021.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 4</td>
+<td> <a href="quizzes/2021-Spring/solns_qu04-253-2021.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 5</td>
+<td> <a href="quizzes/2021-Spring/solns_qu05-253-2021.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 6</td>
+<td> <a href="quizzes/2021-Spring/solns_qu06-253-2021.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 7</td>
+<td> <a href="quizzes/2021-Spring/solns_qu07-253-2021.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 8</td>
+<td> <a href="quizzes/2021-Spring/solns_qu08-253-2021.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 9</td>
+<td> <a href="quizzes/2021-Spring/solns_qu09-253-2021.pdf">Solutions</a></td>
+</tr>
+
+</table>
+
+
+
+<table class="asst-table">
+<tr><th colspan="2"><b>Fall 2018</b></th></tr>
+
+<tr>
+<td>Quiz 1</td>
+<td> <a href="quizzes/2018-Fall/M253Q1sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 2</td>
+<td> <a href="quizzes/2018-Fall/M253Q2sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 3</td>
+<td> <a href="quizzes/2018-Fall/M253Q3sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 4</td>
+<td> <a href="quizzes/2018-Fall/M253Q4sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 5</td>
+<td> <a href="quizzes/2018-Fall/M253Q5sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 6</td>
+<td> <a href="quizzes/2018-Fall/M253Q6sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 7</td>
+<td> <a href="quizzes/2018-Fall/M253Q7sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 8</td>
+<td> <a href="quizzes/2018-Fall/M253Q8sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 9</td>
+<td> <a href="quizzes/2018-Fall/M253Q9sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 10</td>
+<td> <a href="quizzes/2018-Fall/M253Q10sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 11</td>
+<td> <a href="quizzes/2018-Fall/M253Q11sols.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 12</td>
+<td> <a href="quizzes/2018-Fall/M253Q12sols.pdf">Solutions</a></td>
+</tr>
+
+</table>
+
+
+
+<table class="asst-table">
+<tr><th colspan="2"><b>Spring 2018</b></th></tr>
+
+<tr>
+<td>Quiz 1</td>
+<td> <a href="quizzes/2018-Spring/Q1.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 2</td>
+<td> <a href="quizzes/2018-Spring/Q2.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 3</td>
+<td> <a href="quizzes/2018-Spring/Q3.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 4</td>
+<td> <a href="quizzes/2018-Spring/Q4.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 5</td>
+<td> <a href="quizzes/2018-Spring/Q5.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 6</td>
+<td> <a href="quizzes/2018-Spring/Q6.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 7</td>
+<td> <a href="quizzes/2018-Spring/Q7.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 8</td>
+<td> <a href="quizzes/2018-Spring/Q8.pdf">Solutions</a></td>
+</tr>
+
+<tr>
+<td>Quiz 9</td>
+<td> <a href="quizzes/2018-Spring/Q9.pdf">Solutions</a></td>
+</tr>
+
+</table>
+
+</div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Site JavaScript -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
